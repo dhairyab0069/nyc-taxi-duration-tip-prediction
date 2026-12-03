@@ -69,3 +69,4 @@ tests/                    cleaning, leakage, metrics, features, baseline fallbac
 .github/workflows/        CI: ruff and pytest on every push
 runs/                     results.json for each task (prediction parquet files are git-ignored)
 ```
+
